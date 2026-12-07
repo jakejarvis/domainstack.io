@@ -15,7 +15,7 @@ catalog:
   '@trpc/server': ^11.29.7
   '@trpc/tanstack-react-query': ^11.29.7
   '@types/node': ^26.6.6
-  '@types/react': 19.3.0
+  '@types/react': 19.3.3
   '@types/react-dom': 19.3.0
   '@vercel/functions': ^3.11.3
   ipaddr.js: ^2.5.0
