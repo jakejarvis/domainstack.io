@@ -23,7 +23,7 @@ catalog:
   rdapper: ^0.18.0
   sonner: ^2.0.8
   superjson: ^2.2.7
-  vitest: ^5.1.1
+  vitest: ^5.1.2
   workflow: ^5.7.1
   zod: ^4.6.7
 overrides:
