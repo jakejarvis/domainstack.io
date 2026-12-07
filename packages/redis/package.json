@@ -19,7 +19,7 @@
   "dependencies": {
     "@domainstack/logger": "workspace:*",
     "@upstash/ratelimit": "^2.2.1",
-    "@upstash/redis": "^1.41.0",
+    "@upstash/redis": "^1.41.1",
     "@vercel/functions": "catalog:",
     "ipaddr.js": "catalog:"
   },
