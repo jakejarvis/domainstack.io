@@ -27,7 +27,7 @@ jobs:
       - name: Setup pnpm
         uses: pnpm/setup@v3
         with:
-          runtime: node@26
+          runtime: node@26.15.0
           cache: true
 
       - name: Install Playwright browsers
