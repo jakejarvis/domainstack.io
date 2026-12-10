@@ -52,7 +52,7 @@
     "@posthog/mcp": "^1.6.1",
     "@posthog/nextjs-config": "^1.12.2",
     "@tabler/icons-react": "catalog:",
-    "@tanstack/react-hotkeys": "^0.27.2",
+    "@tanstack/react-hotkeys": "^0.35.0",
     "@tanstack/react-query": "^5.108.2",
     "@tanstack/react-query-devtools": "^5.108.2",
     "@tanstack/react-table": "^9.3.1",
