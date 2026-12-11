@@ -28,7 +28,7 @@
     "@domainstack/workflows": "workspace:*",
     "@trpc/server": "catalog:",
     "@vercel/functions": "catalog:",
-    "posthog-node": "^6.0.5",
+    "posthog-node": "^6.8.3",
     "superjson": "catalog:",
     "workflow": "catalog:",
     "zod": "catalog:"
