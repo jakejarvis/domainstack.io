@@ -11,9 +11,9 @@ catalog:
   '@opentelemetry/sdk-metrics': ^2.12.1
   '@opentelemetry/sdk-trace-base': ^2.12.1
   '@tabler/icons-react': ^3.52.0
-  '@trpc/client': ^11.29.7
-  '@trpc/server': ^11.29.7
-  '@trpc/tanstack-react-query': ^11.29.7
+  '@trpc/client': ^11.36.8
+  '@trpc/server': ^11.36.8
+  '@trpc/tanstack-react-query': ^11.36.8
   '@types/node': ^26.6.6
   '@types/react': 19.3.0
   '@types/react-dom': 19.3.0
