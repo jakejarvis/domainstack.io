@@ -48,7 +48,7 @@
     "@opentelemetry/sdk-logs": "catalog:",
     "@opentelemetry/sdk-metrics": "catalog:",
     "@opentelemetry/sdk-trace-base": "catalog:",
-    "@posthog/ai": "^8.22.0",
+    "@posthog/ai": "^8.24.2",
     "@posthog/mcp": "^1.6.1",
     "@posthog/nextjs-config": "^1.12.2",
     "@tabler/icons-react": "catalog:",
