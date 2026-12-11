@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@better-auth/drizzle-adapter": "^1.7.27",
-    "@better-auth/infra": "^0.4.31",
+    "@better-auth/infra": "^0.4.35",
     "@domainstack/db": "workspace:*",
     "@domainstack/email": "workspace:*",
     "@domainstack/logger": "workspace:*",
