@@ -64,7 +64,7 @@
     "@vercel/toolbar": "^0.2.7",
     "ai": "^7.0.179",
     "flags": "^4.5.0",
-    "geist": "^1.9.2",
+    "geist": "^1.10.0",
     "jotai": "^3.0.2",
     "maplibre-gl": "^6.19.0",
     "mcp-handler": "^2.4.0",
