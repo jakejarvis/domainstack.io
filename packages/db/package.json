@@ -31,7 +31,7 @@
     "pg": "^8.23.1"
   },
   "devDependencies": {
-    "@better-auth/utils": "^0.5.1",
+    "@better-auth/utils": "^0.5.3",
     "@domainstack/typescript-config": "workspace:*",
     "@electric-sql/pglite": "^0.5.17",
     "@types/node": "catalog:",
