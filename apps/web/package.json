@@ -61,7 +61,7 @@
     "@trpc/tanstack-react-query": "catalog:",
     "@vercel/functions": "catalog:",
     "@vercel/otel": "^2.3.0",
-    "@vercel/toolbar": "^0.2.7",
+    "@vercel/toolbar": "^0.2.9",
     "ai": "^7.0.179",
     "flags": "^4.5.0",
     "geist": "^1.9.2",
