@@ -26,7 +26,7 @@
     "@domainstack/types": "workspace:*",
     "@domainstack/utils": "workspace:*",
     "@polar-sh/better-auth": "^2.1.5",
-    "@polar-sh/sdk": "^1.3.2",
+    "@polar-sh/sdk": "^1.6.0",
     "@vercel/functions": "catalog:"
   },
   "devDependencies": {
