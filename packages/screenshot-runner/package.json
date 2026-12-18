@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@ghostery/adblocker-puppeteer": "2.20.3",
-    "puppeteer": "25.18.1"
+    "puppeteer": "25.19.0"
   },
   "devDependencies": {
     "@types/node": "catalog:"
