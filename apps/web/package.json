@@ -84,7 +84,7 @@
     "sonner": "catalog:",
     "streamdown": "^2.8.0",
     "superjson": "catalog:",
-    "ts-ics": "^2.4.9",
+    "ts-ics": "^2.4.10",
     "workflow": "catalog:",
     "zod": "catalog:",
     "zustand": "^5.1.0"
