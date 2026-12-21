@@ -33,7 +33,7 @@
     "oxlint": "^1.94.0",
     "oxlint-tsgolint": "^7.0.2008",
     "turbo": "^2.11.13",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=26.x"
