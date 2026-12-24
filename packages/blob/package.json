@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@domainstack/logger": "workspace:*",
-    "@vercel/blob": "^2.9.0",
+    "@vercel/blob": "^3.0.1",
     "files-sdk": "^3.2.0"
   },
   "devDependencies": {
