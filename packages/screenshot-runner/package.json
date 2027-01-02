@@ -11,7 +11,7 @@
     "fmt:check": "oxfmt --check --config ../../.oxfmtrc.json"
   },
   "dependencies": {
-    "@ghostery/adblocker-puppeteer": "2.20.3",
+    "@ghostery/adblocker-puppeteer": "2.20.6",
     "puppeteer": "25.18.1"
   },
   "devDependencies": {
